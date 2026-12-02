@@ -171,3 +171,18 @@ Images/
 
 # Ignore images
 images/
+# Images and figure exports: ignore everywhere except the project logo
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.tif
+*.tiff
+*.pdf
+*.eps
+*.webp
+reports/figures/**
+!reports/figures/.gitkeep
+!assets/aki_futi_logo.svg
