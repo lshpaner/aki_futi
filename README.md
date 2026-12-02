@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/aki_futi_logo.svg" alt="AKI-fUTI" width="560"></p>
+
 AKI-fUTI: Predicting Acute Kidney Injury in Children with Febrile UTI
 =====================================================================
 
