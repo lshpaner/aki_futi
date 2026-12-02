@@ -1,0 +1,10 @@
+-e .
+eda_toolkit==0.0.30
+equiboots==0.0.1a14
+loguru==0.7.3
+mlflow==2.19.0
+model_tuner==0.0.34b10
+python-dotenv==1.0.1
+shap==0.46.0
+typer==0.15.1
+openpyxl==3.1.5
