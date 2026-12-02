@@ -89,6 +89,7 @@ def test_return_model_metrics_single_input(mock_model):
         optimal_threshold=True,
         print_threshold=True,
         model_metrics=True,
+        return_dict=True,
     )
 
     assert isinstance(result, pd.DataFrame)
@@ -134,7 +135,9 @@ def test_return_model_metrics_different_metrics_per_input(
     Test when return_metrics returns different metrics for different inputs.
     """
 
-    def side_effect(X, y, optimal_threshold, print_threshold, model_metrics):
+    def side_effect(
+        X, y, optimal_threshold, print_threshold, model_metrics, return_dict
+    ):
         if np.array_equal(X, sample_inputs["train"][0]):
             return {"accuracy": 0.9124, "f1": 0.8876}
         else:

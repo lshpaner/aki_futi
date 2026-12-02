@@ -43,7 +43,6 @@ from core.constants import (
     databricks_username,
 )
 
-
 ################################################################################
 ############################## Preprocessing ###################################
 #                                                                              #
@@ -1700,6 +1699,9 @@ def return_model_metrics(inputs: dict, model, estimator_name) -> pd.Series:
             optimal_threshold=True,
             print_threshold=True,
             model_metrics=True,
+            # Without return_dict, model_tuner returns None under k-fold and
+            # no metrics reach MLflow
+            return_dict=True,
         )
 
         metrics = pd.Series(return_metrics_dict).to_frame(estimator_name)
