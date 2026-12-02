@@ -2,7 +2,6 @@
   <tr>
     <td valign="middle">
       <h1>Predicting Acute Kidney Injury in Children with Febrile Urinary Tract Infection</h1>
-      <p>About one in seven children hospitalized for a febrile UTI develops acute kidney injury, yet the published risk factors depend on congenital anomalies of the kidney and urinary tract (CAKUT) often diagnosed only during the workup that follows admission. This project builds machine learning models on the open AKI-fUTI cohort (849 children, Italian multicenter) using only information available at admission, validates them with stratified cross-validation, and compares them against the published logistic model on discrimination, precision-recall and calibration.</p>
     </td>
     <td valign="middle" width="340" align="center">
       <img src="assets/aki_futi_logo.svg" alt="AKI-fUTI" width="340"/>
@@ -10,13 +9,7 @@
   </tr>
 </table>
 
-AKI-fUTI: Predicting Acute Kidney Injury in Children with Febrile UTI
-=====================================================================
-
-Machine learning models that predict acute kidney injury (AKI, KDIGO serum
-creatinine criteria) in children hospitalized for a febrile urinary tract
-infection, using only information available at admission. Built on the
-`cookie_model` template (`model-tuner`, `eda-toolkit`, `equiboots`).
+About one in seven children hospitalized for a febrile UTI develops acute kidney injury, yet the published risk factors depend on congenital anomalies of the kidney and urinary tract (CAKUT) often diagnosed only during the workup that follows admission. This project builds machine learning models on the open AKI-fUTI cohort (849 children, Italian multicenter) using only information available at admission, validates them with stratified cross-validation, and compares them against the published logistic model on discrimination, precision-recall and calibration.
 
 ---
 
