@@ -186,3 +186,8 @@ images/
 reports/figures/**
 !reports/figures/.gitkeep
 !assets/aki_futi_logo.svg
+
+# Dashboard export (small CSV/JSON read by lshpaner/flask_apps)
+!reports/dashboard/
+!reports/dashboard/*.csv
+!reports/dashboard/*.json

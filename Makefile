@@ -312,6 +312,17 @@ train_eval_pipeline: train_all_models eval_all_models
 preproc_train_eval: preproc_pipeline train_eval_pipeline
 
 ################################################################################
+############################## Dashboard Export ################################
+################################################################################
+
+## Export OOF predictions, thresholds and summaries to reports/dashboard/ (read by flask_apps)
+.PHONY: export_dashboard
+export_dashboard:
+	$(PY) modeling/export_dashboard.py \
+		--select-metric "$(SELECT_METRIC)" \
+		--output-dir ./reports/dashboard
+
+################################################################################
 ############################# Feature Ablation #################################
 ################################################################################
 
