@@ -21,6 +21,8 @@ thresholds.json  {"model_<algo>": threshold}
 age_freq.csv     variable, age_group, level, count (bar graphs by age)
 table1.csv       label, no_aki, aki, p, indent, bold_p
 about.json       cohort counts, best model, bootstrap 95% CIs, settings
+fairness*.csv/json  bias and fairness by sex and age band for the best model
+                 (see modeling/export_fairness.py)
 """
 
 import json
@@ -293,6 +295,12 @@ def main(
     }
     (out / "about.json").write_text(json.dumps(about, indent=2, ensure_ascii=False) + "\n")
     typer.echo(f"Best model: {best}. Wrote dashboard files to {out}/")
+
+    # Bias and fairness for the best model, as in notebooks/bias_fairness.ipynb
+    from modeling.export_fairness import export_fairness
+
+    export_fairness(X, y, probs[best], thresholds[best], out, n_boot=n_boot,
+                    echo=typer.echo)
 
 
 if __name__ == "__main__":

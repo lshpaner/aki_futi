@@ -1,0 +1,409 @@
+{
+ "n_boot": 2000,
+ "reference": {
+  "sex": "Boys",
+  "age_band": "<1 yr"
+ },
+ "vars": {
+  "sex": {
+   "Girls": {
+    "Accuracy_diff": {
+     "statistic": -0.101147,
+     "p_value": 0.000527,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.158338,
+      -0.043957
+     ]
+    },
+    "Precision_diff": {
+     "statistic": 0.001889,
+     "p_value": 0.960488,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.072849,
+      0.076627
+     ]
+    },
+    "Recall_diff": {
+     "statistic": 0.115147,
+     "p_value": 0.112251,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.026958,
+      0.257252
+     ]
+    },
+    "F1_Score_diff": {
+     "statistic": 0.025512,
+     "p_value": 0.576742,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.064074,
+      0.115098
+     ]
+    },
+    "Specificity_diff": {
+     "statistic": -0.138796,
+     "p_value": 1.5e-05,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.201587,
+      -0.076006
+     ]
+    },
+    "FP_Rate_diff": {
+     "statistic": 0.138796,
+     "p_value": 1.5e-05,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.076006,
+      0.201587
+     ]
+    },
+    "FN_Rate_diff": {
+     "statistic": -0.115147,
+     "p_value": 0.112251,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.257252,
+      0.026958
+     ]
+    },
+    "Prevalence_diff": {
+     "statistic": 0.053637,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      null,
+      null
+     ]
+    },
+    "Predicted_Prevalence_diff": {
+     "statistic": 0.161904,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.105385,
+      0.218423
+     ]
+    },
+    "ROC_AUC_diff": {
+     "statistic": -0.026367,
+     "p_value": 0.460869,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.096448,
+      0.043714
+     ]
+    },
+    "Average_Precision_Score_diff": {
+     "statistic": 0.001028,
+     "p_value": 0.989073,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.146046,
+      0.148101
+     ]
+    },
+    "Brier_Score_diff": {
+     "statistic": 0.038809,
+     "p_value": 8e-06,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.021765,
+      0.055853
+     ]
+    },
+    "Calibration_AUC_diff": {
+     "statistic": 0.027604,
+     "p_value": 0.667732,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.098432,
+      0.15364
+     ]
+    }
+   }
+  },
+  "age_band": {
+   "1-5 yr": {
+    "Accuracy_diff": {
+     "statistic": -0.373653,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.444439,
+      -0.302866
+     ]
+    },
+    "Precision_diff": {
+     "statistic": 0.071226,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.055675,
+      0.198128
+     ]
+    },
+    "Recall_diff": {
+     "statistic": 0.476573,
+     "p_value": 0.000191,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.268243,
+      0.684902
+     ]
+    },
+    "F1_Score_diff": {
+     "statistic": 0.17806,
+     "p_value": 0.455746,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.031143,
+      0.324977
+     ]
+    },
+    "Specificity_diff": {
+     "statistic": -0.509254,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.595029,
+      -0.42348
+     ]
+    },
+    "FP_Rate_diff": {
+     "statistic": 0.509254,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.42348,
+      0.595029
+     ]
+    },
+    "FN_Rate_diff": {
+     "statistic": -0.476573,
+     "p_value": 0.000191,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.684902,
+      -0.268243
+     ]
+    },
+    "Prevalence_diff": {
+     "statistic": 0.198582,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.198582,
+      0.198582
+     ]
+    },
+    "Predicted_Prevalence_diff": {
+     "statistic": 0.55673,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.48443,
+      0.62903
+     ]
+    },
+    "ROC_AUC_diff": {
+     "statistic": -0.050527,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.165699,
+      0.064645
+     ]
+    },
+    "Average_Precision_Score_diff": {
+     "statistic": 0.143846,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.043039,
+      0.33073
+     ]
+    },
+    "Brier_Score_diff": {
+     "statistic": 0.12617,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.104221,
+      0.14812
+     ]
+    },
+    "Calibration_AUC_diff": {
+     "statistic": 0.016577,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.122182,
+      0.155335
+     ]
+    }
+   },
+   "≥5 yr": {
+    "Accuracy_diff": {
+     "statistic": -0.448329,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.505632,
+      -0.391026
+     ]
+    },
+    "Precision_diff": {
+     "statistic": 0.139905,
+     "p_value": 0.469176,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.023945,
+      0.255865
+     ]
+    },
+    "Recall_diff": {
+     "statistic": 0.633658,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.465986,
+      0.801329
+     ]
+    },
+    "F1_Score_diff": {
+     "statistic": 0.273895,
+     "p_value": 0.00084,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.144741,
+      0.40305
+     ]
+    },
+    "Specificity_diff": {
+     "statistic": -0.787338,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.871365,
+      -0.70331
+     ]
+    },
+    "FP_Rate_diff": {
+     "statistic": 0.787338,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.70331,
+      0.871365
+     ]
+    },
+    "FN_Rate_diff": {
+     "statistic": -0.633658,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.801329,
+      -0.465986
+     ]
+    },
+    "Prevalence_diff": {
+     "statistic": 0.309271,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.309271,
+      0.309271
+     ]
+    },
+    "Predicted_Prevalence_diff": {
+     "statistic": 0.817776,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.758804,
+      0.876748
+     ]
+    },
+    "ROC_AUC_diff": {
+     "statistic": -0.152187,
+     "p_value": 0.76191,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.289052,
+      -0.015321
+     ]
+    },
+    "Average_Precision_Score_diff": {
+     "statistic": 0.123969,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.059113,
+      0.307052
+     ]
+    },
+    "Brier_Score_diff": {
+     "statistic": 0.200096,
+     "p_value": 0.0,
+     "significant": true,
+     "test": "bootstrap_mean",
+     "ci": [
+      0.165571,
+      0.234621
+     ]
+    },
+    "Calibration_AUC_diff": {
+     "statistic": 0.007943,
+     "p_value": 1.0,
+     "significant": false,
+     "test": "bootstrap_mean",
+     "ci": [
+      -0.114623,
+      0.13051
+     ]
+    }
+   }
+  }
+ }
+}

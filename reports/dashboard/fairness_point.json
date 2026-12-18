@@ -1,0 +1,435 @@
+{
+ "threshold": 0.106,
+ "reference": {
+  "sex": "Boys",
+  "age_band": "<1 yr"
+ },
+ "groups": {
+  "sex": [
+   "Boys",
+   "Girls"
+  ],
+  "age_band": [
+   "<1 yr",
+   "1-5 yr",
+   "≥5 yr"
+  ]
+ },
+ "vars": {
+  "sex": {
+   "metrics": {
+    "Boys": {
+     "ROC AUC": 0.833471,
+     "Average Precision Score": 0.431118,
+     "Precision": 0.347826,
+     "Recall": 0.689655,
+     "Specificity": 0.819712,
+     "F1 Score": 0.462428,
+     "FP Rate": 0.180288,
+     "FN Rate": 0.310345,
+     "Prevalence": 0.122363,
+     "Predicted Prevalence": 0.242616,
+     "Brier Score": 0.08632,
+     "Calibration AUC": 0.143854,
+     "Accuracy": 0.803797,
+     "TP": 40.0,
+     "FP": 75.0,
+     "FN": 18.0,
+     "TN": 341.0
+    },
+    "Girls": {
+     "ROC AUC": 0.805727,
+     "Average Precision Score": 0.434226,
+     "Precision": 0.348684,
+     "Recall": 0.80303,
+     "Specificity": 0.679612,
+     "F1 Score": 0.486239,
+     "FP Rate": 0.320388,
+     "FN Rate": 0.19697,
+     "Prevalence": 0.176,
+     "Predicted Prevalence": 0.405333,
+     "Brier Score": 0.125498,
+     "Calibration AUC": 0.192727,
+     "Accuracy": 0.701333,
+     "TP": 53.0,
+     "FP": 99.0,
+     "FN": 13.0,
+     "TN": 210.0
+    }
+   },
+   "n": {
+    "Boys": 474,
+    "Girls": 375
+   },
+   "n_aki": {
+    "Boys": 58,
+    "Girls": 66
+   },
+   "tests": {
+    "omnibus": {
+     "Recall": {
+      "statistic": 1.554859,
+      "p_value": 0.21242,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Precision": {
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Accuracy": {
+      "statistic": 11.448195,
+      "p_value": 0.000716,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "F1 Score": {
+      "statistic": 0.064104,
+      "p_value": 0.800123,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Specificity": {
+      "statistic": 18.319032,
+      "p_value": 1.9e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FP Rate": {
+      "statistic": 18.319032,
+      "p_value": 1.9e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FN Rate": {
+      "statistic": 1.554859,
+      "p_value": 0.21242,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Predicted Prevalence": {
+      "statistic": 24.963636,
+      "p_value": 1e-06,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     }
+    },
+    "Girls": {
+     "Recall": {
+      "statistic": 1.554859,
+      "p_value": 0.21242,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Precision": {
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Accuracy": {
+      "statistic": 11.448195,
+      "p_value": 0.000716,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "F1 Score": {
+      "statistic": 0.064104,
+      "p_value": 0.800123,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Specificity": {
+      "statistic": 18.319032,
+      "p_value": 1.9e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FP Rate": {
+      "statistic": 18.319032,
+      "p_value": 1.9e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FN Rate": {
+      "statistic": 1.554859,
+      "p_value": 0.21242,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Predicted Prevalence": {
+      "statistic": 24.963636,
+      "p_value": 1e-06,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     }
+    }
+   }
+  },
+  "age_band": {
+   "metrics": {
+    "<1 yr": {
+     "ROC AUC": 0.768296,
+     "Average Precision Score": 0.327457,
+     "Precision": 0.261905,
+     "Recall": 0.34375,
+     "Specificity": 0.939096,
+     "F1 Score": 0.297297,
+     "FP Rate": 0.060904,
+     "FN Rate": 0.65625,
+     "Prevalence": 0.05915,
+     "Predicted Prevalence": 0.077634,
+     "Brier Score": 0.04803,
+     "Calibration AUC": 0.156951,
+     "Accuracy": 0.903882,
+     "TP": 11.0,
+     "FP": 31.0,
+     "FN": 21.0,
+     "TN": 478.0
+    },
+    "1-5 yr": {
+     "ROC AUC": 0.718611,
+     "Average Precision Score": 0.462918,
+     "Precision": 0.333333,
+     "Recall": 0.82,
+     "Specificity": 0.430556,
+     "F1 Score": 0.473988,
+     "FP Rate": 0.569444,
+     "FN Rate": 0.18,
+     "Prevalence": 0.257732,
+     "Predicted Prevalence": 0.634021,
+     "Brier Score": 0.173977,
+     "Calibration AUC": 0.22556,
+     "Accuracy": 0.530928,
+     "TP": 41.0,
+     "FP": 82.0,
+     "FN": 9.0,
+     "TN": 62.0
+    },
+    "≥5 yr": {
+     "ROC AUC": 0.616402,
+     "Average Precision Score": 0.441582,
+     "Precision": 0.401961,
+     "Recall": 0.97619,
+     "Specificity": 0.152778,
+     "F1 Score": 0.569444,
+     "FP Rate": 0.847222,
+     "FN Rate": 0.02381,
+     "Prevalence": 0.368421,
+     "Predicted Prevalence": 0.894737,
+     "Brier Score": 0.247733,
+     "Calibration AUC": 0.172756,
+     "Accuracy": 0.45614,
+     "TP": 41.0,
+     "FP": 61.0,
+     "FN": 1.0,
+     "TN": 11.0
+    }
+   },
+   "n": {
+    "<1 yr": 541,
+    "1-5 yr": 194,
+    "≥5 yr": 114
+   },
+   "n_aki": {
+    "<1 yr": 32,
+    "1-5 yr": 50,
+    "≥5 yr": 42
+   },
+   "tests": {
+    "omnibus": {
+     "Recall": {
+      "statistic": 40.933651,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Precision": {
+      "statistic": 2.796372,
+      "p_value": 0.247045,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Accuracy": {
+      "statistic": 174.186873,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "F1 Score": {
+      "statistic": 9.094116,
+      "p_value": 0.010598,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Specificity": {
+      "statistic": 320.740218,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FP Rate": {
+      "statistic": 320.740218,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FN Rate": {
+      "statistic": 40.933651,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Predicted Prevalence": {
+      "statistic": 410.696747,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     }
+    },
+    "1-5 yr": {
+     "Recall": {
+      "statistic": 17.07811,
+      "p_value": 7.2e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Precision": {
+      "statistic": 0.446167,
+      "p_value": 1.0,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Accuracy": {
+      "statistic": 124.378528,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "F1 Score": {
+      "statistic": 3.36823,
+      "p_value": 0.13293,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Specificity": {
+      "statistic": 199.310794,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FP Rate": {
+      "statistic": 199.310794,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FN Rate": {
+      "statistic": 17.07811,
+      "p_value": 7.2e-05,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Predicted Prevalence": {
+      "statistic": 250.724783,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     }
+    },
+    "≥5 yr": {
+     "Recall": {
+      "statistic": 31.811747,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Precision": {
+      "statistic": 1.958798,
+      "p_value": 0.323284,
+      "significant": false,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Accuracy": {
+      "statistic": 128.213198,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "F1 Score": {
+      "statistic": 8.06416,
+      "p_value": 0.00903,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Specificity": {
+      "statistic": 286.765002,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FP Rate": {
+      "statistic": 286.765002,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "FN Rate": {
+      "statistic": 31.811747,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     },
+     "Predicted Prevalence": {
+      "statistic": 361.784749,
+      "p_value": 0.0,
+      "significant": true,
+      "test": "Chi-Square Test",
+      "ci": null
+     }
+    }
+   }
+  }
+ }
+}
