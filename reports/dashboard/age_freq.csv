@@ -1,0 +1,169 @@
+variable,age_group,level,count
+AKI,<3 mo,No AKI,239
+AKI,<3 mo,AKI,7
+AKI,3-6 mo,No AKI,154
+AKI,3-6 mo,AKI,9
+AKI,6-12 mo,No AKI,116
+AKI,6-12 mo,AKI,16
+AKI,1-2 yr,No AKI,81
+AKI,1-2 yr,AKI,14
+AKI,2-5 yr,No AKI,63
+AKI,2-5 yr,AKI,36
+AKI,5-10 yr,No AKI,35
+AKI,5-10 yr,AKI,25
+AKI,≥10 yr,No AKI,37
+AKI,≥10 yr,AKI,17
+Sex,<3 mo,Girls,64
+Sex,<3 mo,Boys,182
+Sex,3-6 mo,Girls,53
+Sex,3-6 mo,Boys,110
+Sex,6-12 mo,Girls,73
+Sex,6-12 mo,Boys,59
+Sex,1-2 yr,Girls,51
+Sex,1-2 yr,Boys,44
+Sex,2-5 yr,Girls,65
+Sex,2-5 yr,Boys,34
+Sex,5-10 yr,Girls,38
+Sex,5-10 yr,Boys,22
+Sex,≥10 yr,Girls,31
+Sex,≥10 yr,Boys,23
+Preexisting CAKUT,<3 mo,No,226
+Preexisting CAKUT,<3 mo,Yes,20
+Preexisting CAKUT,3-6 mo,No,142
+Preexisting CAKUT,3-6 mo,Yes,21
+Preexisting CAKUT,6-12 mo,No,113
+Preexisting CAKUT,6-12 mo,Yes,19
+Preexisting CAKUT,1-2 yr,No,82
+Preexisting CAKUT,1-2 yr,Yes,13
+Preexisting CAKUT,2-5 yr,No,77
+Preexisting CAKUT,2-5 yr,Yes,22
+Preexisting CAKUT,5-10 yr,No,48
+Preexisting CAKUT,5-10 yr,Yes,12
+Preexisting CAKUT,≥10 yr,No,41
+Preexisting CAKUT,≥10 yr,Yes,13
+Previous UTI,<3 mo,No,231
+Previous UTI,<3 mo,Yes,15
+Previous UTI,3-6 mo,No,137
+Previous UTI,3-6 mo,Yes,26
+Previous UTI,6-12 mo,No,100
+Previous UTI,6-12 mo,Yes,32
+Previous UTI,1-2 yr,No,70
+Previous UTI,1-2 yr,Yes,25
+Previous UTI,2-5 yr,No,55
+Previous UTI,2-5 yr,Yes,44
+Previous UTI,5-10 yr,No,40
+Previous UTI,5-10 yr,Yes,20
+Previous UTI,≥10 yr,No,31
+Previous UTI,≥10 yr,Yes,23
+Preterm Birth,<3 mo,No,200
+Preterm Birth,<3 mo,Yes,46
+Preterm Birth,3-6 mo,No,132
+Preterm Birth,3-6 mo,Yes,31
+Preterm Birth,6-12 mo,No,112
+Preterm Birth,6-12 mo,Yes,20
+Preterm Birth,1-2 yr,No,81
+Preterm Birth,1-2 yr,Yes,14
+Preterm Birth,2-5 yr,No,89
+Preterm Birth,2-5 yr,Yes,10
+Preterm Birth,5-10 yr,No,55
+Preterm Birth,5-10 yr,Yes,5
+Preterm Birth,≥10 yr,No,50
+Preterm Birth,≥10 yr,Yes,4
+Low Birth Weight (<2.5 kg),<3 mo,No,211
+Low Birth Weight (<2.5 kg),<3 mo,Yes,19
+Low Birth Weight (<2.5 kg),3-6 mo,No,134
+Low Birth Weight (<2.5 kg),3-6 mo,Yes,13
+Low Birth Weight (<2.5 kg),6-12 mo,No,108
+Low Birth Weight (<2.5 kg),6-12 mo,Yes,7
+Low Birth Weight (<2.5 kg),1-2 yr,No,73
+Low Birth Weight (<2.5 kg),1-2 yr,Yes,7
+Low Birth Weight (<2.5 kg),2-5 yr,No,65
+Low Birth Weight (<2.5 kg),2-5 yr,Yes,6
+Low Birth Weight (<2.5 kg),5-10 yr,No,36
+Low Birth Weight (<2.5 kg),5-10 yr,Yes,3
+Low Birth Weight (<2.5 kg),≥10 yr,No,25
+Low Birth Weight (<2.5 kg),≥10 yr,Yes,7
+Vomiting,<3 mo,No,216
+Vomiting,<3 mo,Yes,30
+Vomiting,3-6 mo,No,133
+Vomiting,3-6 mo,Yes,30
+Vomiting,6-12 mo,No,97
+Vomiting,6-12 mo,Yes,35
+Vomiting,1-2 yr,No,69
+Vomiting,1-2 yr,Yes,25
+Vomiting,2-5 yr,No,80
+Vomiting,2-5 yr,Yes,19
+Vomiting,5-10 yr,No,44
+Vomiting,5-10 yr,Yes,16
+Vomiting,≥10 yr,No,42
+Vomiting,≥10 yr,Yes,12
+Dehydration,<3 mo,No,204
+Dehydration,<3 mo,Yes,27
+Dehydration,3-6 mo,No,131
+Dehydration,3-6 mo,Yes,13
+Dehydration,6-12 mo,No,113
+Dehydration,6-12 mo,Yes,11
+Dehydration,1-2 yr,No,80
+Dehydration,1-2 yr,Yes,8
+Dehydration,2-5 yr,No,82
+Dehydration,2-5 yr,Yes,9
+Dehydration,5-10 yr,No,49
+Dehydration,5-10 yr,Yes,5
+Dehydration,≥10 yr,No,48
+Dehydration,≥10 yr,Yes,6
+Sepsis,<3 mo,No,215
+Sepsis,<3 mo,Yes,14
+Sepsis,3-6 mo,No,139
+Sepsis,3-6 mo,Yes,5
+Sepsis,6-12 mo,No,118
+Sepsis,6-12 mo,Yes,4
+Sepsis,1-2 yr,No,86
+Sepsis,1-2 yr,Yes,1
+Sepsis,2-5 yr,No,90
+Sepsis,2-5 yr,Yes,1
+Sepsis,5-10 yr,No,50
+Sepsis,5-10 yr,Yes,4
+Sepsis,≥10 yr,No,54
+Sepsis,≥10 yr,Yes,0
+Capillary Refill >2 s,<3 mo,No,213
+Capillary Refill >2 s,<3 mo,Yes,17
+Capillary Refill >2 s,3-6 mo,No,138
+Capillary Refill >2 s,3-6 mo,Yes,6
+Capillary Refill >2 s,6-12 mo,No,119
+Capillary Refill >2 s,6-12 mo,Yes,3
+Capillary Refill >2 s,1-2 yr,No,86
+Capillary Refill >2 s,1-2 yr,Yes,0
+Capillary Refill >2 s,2-5 yr,No,89
+Capillary Refill >2 s,2-5 yr,Yes,1
+Capillary Refill >2 s,5-10 yr,No,52
+Capillary Refill >2 s,5-10 yr,Yes,2
+Capillary Refill >2 s,≥10 yr,No,51
+Capillary Refill >2 s,≥10 yr,Yes,2
+Heart Rate >2 SDS,<3 mo,No,200
+Heart Rate >2 SDS,<3 mo,Yes,46
+Heart Rate >2 SDS,3-6 mo,No,145
+Heart Rate >2 SDS,3-6 mo,Yes,18
+Heart Rate >2 SDS,6-12 mo,No,110
+Heart Rate >2 SDS,6-12 mo,Yes,22
+Heart Rate >2 SDS,1-2 yr,No,73
+Heart Rate >2 SDS,1-2 yr,Yes,22
+Heart Rate >2 SDS,2-5 yr,No,68
+Heart Rate >2 SDS,2-5 yr,Yes,31
+Heart Rate >2 SDS,5-10 yr,No,46
+Heart Rate >2 SDS,5-10 yr,Yes,14
+Heart Rate >2 SDS,≥10 yr,No,39
+Heart Rate >2 SDS,≥10 yr,Yes,15
+GCS <15,<3 mo,No,226
+GCS <15,<3 mo,Yes,20
+GCS <15,3-6 mo,No,157
+GCS <15,3-6 mo,Yes,6
+GCS <15,6-12 mo,No,121
+GCS <15,6-12 mo,Yes,9
+GCS <15,1-2 yr,No,92
+GCS <15,1-2 yr,Yes,3
+GCS <15,2-5 yr,No,91
+GCS <15,2-5 yr,Yes,6
+GCS <15,5-10 yr,No,58
+GCS <15,5-10 yr,Yes,2
+GCS <15,≥10 yr,No,52
+GCS <15,≥10 yr,Yes,2

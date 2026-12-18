@@ -1,0 +1,60 @@
+{
+  "best_model": "model_cat",
+  "n": 849,
+  "n_aki": 124,
+  "n_no_aki": 725,
+  "age_only_auc": 0.774,
+  "threshold_note": "Decision threshold per model: the one stored on the model during evaluation (model.threshold[\"average_precision\"])",
+  "metrics": [
+    [
+      "AUC ROC",
+      "0.825 (0.788–0.863)"
+    ],
+    [
+      "Precision / PPV",
+      "0.348 (0.293–0.406)"
+    ],
+    [
+      "Average Precision",
+      "0.426 (0.350–0.523)"
+    ],
+    [
+      "Sensitivity / Recall",
+      "0.750 (0.673–0.825)"
+    ],
+    [
+      "Specificity",
+      "0.760 (0.728–0.792)"
+    ],
+    [
+      "F1-Score",
+      "0.476 (0.414–0.536)"
+    ],
+    [
+      "Brier Score",
+      "0.104 (0.089–0.119)"
+    ],
+    [
+      "Model Threshold (Point Estimate)",
+      "0.106"
+    ]
+  ],
+  "settings": [
+    [
+      "Logistic Regression",
+      "penalty = l2, C = 0.000278256"
+    ],
+    [
+      "Random Forest",
+      "n_estimators = 200, max_depth = 3, criterion = entropy"
+    ],
+    [
+      "XGBoost",
+      "learning_rate = 0.05, n_estimators = 100, max_depth = 3, subsample = 0.8, alpha = 1, lambda = 0.1, colsample_bytree = 1, eval_metric = logloss"
+    ],
+    [
+      "CatBoost",
+      "depth = 6, learning_rate = 0.05, l2_leaf_reg = 10, bagging_temperature = 0, n_estimators = 300, random_strength = 1"
+    ]
+  ]
+}

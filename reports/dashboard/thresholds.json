@@ -1,0 +1,6 @@
+{
+  "model_lr": 0.491,
+  "model_rf": 0.443,
+  "model_xgb": 0.138,
+  "model_cat": 0.106
+}
